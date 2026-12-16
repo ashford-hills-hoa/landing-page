@@ -19,7 +19,7 @@ A modern, responsive website for the Ashford Hills Homeowners Association in Gra
 1. Clone the repository:
 ```bash
 git clone <repository-url>
-cd ashford-hills
+cd landing-page
 ```
 
 2. Install dependencies:
@@ -37,7 +37,7 @@ npm run dev
 ## Project Structure
 
 ```
-ashford-hills/
+landing-page/
 ├── app/
 │   ├── layout.tsx             # Root layout with Header/Footer
 │   ├── page.tsx               # Home page
